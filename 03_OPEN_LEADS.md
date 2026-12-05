@@ -256,7 +256,7 @@ All negative (04).
 
 - Most late `edited` stamps are reaction bumps (02), so fewer hints changed than first thought.
 - Done so far [log]: #1710 matches a pre-edit copy; #8000's wording appears in an Aug 2023 screenshot; #8446's forward copies decode identically.
-- Still to compare: the 38 late edits with no reaction match (02), against 2019–22 copies. Local Reddit captures: `C:\Users\lucas\Desktop\5g\reddit1.txt`, `reddit2.txt`. The Reddit "277" is a typo corrected to 227 on 2019-12-19.
+- Still to compare: the 38 late edits with no reaction match (02), against 2019–22 copies. Local Reddit captures: `C:\Users\user\Desktop\5g\reddit1.txt`, `reddit2.txt`. The Reddit "277" is a typo corrected to 227 on 2019-12-19.
 
 ## 14. Re-run the old "regate" set under full checking
 

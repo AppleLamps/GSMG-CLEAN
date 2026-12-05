@@ -62,7 +62,7 @@ Plus 15 special jobs:
 **Not covered: exactly one job**, the one still running when the run was stopped.
 - The log does not name it, because jobs under 30 s are logged only every 200th completion.
 - Every file larger than 20 MB appears in the log as finished, except three that may simply have finished in under 30 s:
-  - `C:\Users\lucas\.codex\sessions\2026\08\22\rollout-2026-08-22T23-23-35-01a02ca5-….jsonl` (58 MB)
+  - `C:\Users\user\.codex\sessions\2026\08\22\rollout-2026-08-22T23-23-35-01a02ca5-….jsonl` (58 MB)
   - `E:\testing-btc-p\fresh-start\derived\rotating_grille_bridge.json` (37 MB)
   - `runs/2026-09-13_seven_key_bifid/candidates.json` (23 MB)
 - The long-running job is most likely one of these three. A resume should add a per-job completion log and re-run just these three files; each takes minutes at most.

@@ -49,7 +49,7 @@ Result: **31,957 candidate submissions, 22,424 distinct valid scalars, zero matc
 
 This replaces the faulty negative result only for these explicitly tested families. It does not exhaust encodings, passphrases, fragment combinations, or derivation methods. The address-checksum defect does not itself invalidate the separate AES trial code. Original files were retained.
 
-Run from `C:/Users/lucas/Desktop/read`:
+Run from `C:/Users/user/Desktop/read`:
 
 ```powershell
 node .\ADDRESS-INFO\review-key-candidates.cjs

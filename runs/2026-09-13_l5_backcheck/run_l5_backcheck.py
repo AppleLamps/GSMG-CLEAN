@@ -36,10 +36,10 @@ ROOTS = [
     ('fresh-start', r'E:\testing-btc-p\fresh-start', None),
     ('astra', r'D:\astra', None),
     ('puzle', r'D:\puzle', None),
-    ('idk-btc', r'C:\Users\lucas\Desktop\idk-btc', None),
-    ('claude-logs', r'C:\Users\lucas\.claude\projects', 'claude'),
-    ('codex-sessions', r'C:\Users\lucas\.codex\sessions', 'codex'),
-    ('codex-archived', r'C:\Users\lucas\.codex\archived_sessions', 'codex'),
+    ('idk-btc', str(Path.home() / 'Desktop/idk-btc'), None),
+    ('claude-logs', str(Path.home() / '.claude/projects'), 'claude'),
+    ('codex-sessions', str(Path.home() / '.codex/sessions'), 'codex'),
+    ('codex-archived', str(Path.home() / '.codex/archived_sessions'), 'codex'),
 ]
 CLAUDE_PROJECTS = {'C--Users-lucas-Desktop-idk-btc', 'C--Users-lucas-Desktop-idk-btc-telegram-export-9-8-26',
                    'C--Users-lucas-Desktop-rabbit', 'D--5btc', 'D--rabbitv2', 'E--rabbit-combined', 'E--rabbitv4'}

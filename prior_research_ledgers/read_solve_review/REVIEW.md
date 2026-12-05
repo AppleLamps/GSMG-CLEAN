@@ -6,15 +6,15 @@ The review found no new verified puzzle stage, private key, or opened lock. It d
 
 I reviewed the active original-artifact reference, the older desktop findings and their retractions, the creator/forward/plaintext/media sourcebooks, the September 12 creator-context and workstream reports, the archive/Decentraland recovery report, the address review, the original poster and rebus images, selected original Telegram threads, and substantive recent solver messages. I inspected relevant test implementations where their reported conclusions mattered. This is not a claim to have manually read every line of every historical program output or independently searched every media attachment for hidden data.
 
-The primary research copies are in `E:/rabbitv3/rabbit`, `E:/rabbitv4/rabbit`, `E:/rabbitv5/rabbit`, `C:/Users/lucas/Desktop/rabbit`, `C:/Users/lucas/Desktop/read`, and `C:/Users/lucas/Desktop/gsmo-links`. These are overlapping copies, not independent corroborating sources. The older desktop FINDINGS file contains explicit retractions; the September 12 workstreams include completed tests that earlier recommendation lists still describe as future work.
+The primary research copies are in `E:/rabbitv3/rabbit`, `E:/rabbitv4/rabbit`, `E:/rabbitv5/rabbit`, `C:/Users/user/Desktop/rabbit`, `C:/Users/user/Desktop/read`, and `C:/Users/user/Desktop/gsmo-links`. These are overlapping copies, not independent corroborating sources. The older desktop FINDINGS file contains explicit retractions; the September 12 workstreams include completed tests that earlier recommendation lists still describe as future work.
 
 Authoritative starting points:
 
 - [Original artifact reference](E:/rabbitv3/rabbit/GSMG_COMPLETE_PUZZLE_REFERENCE_2026-09-10.txt)
 - [Exact plaintexts and segments](E:/rabbitv3/rabbit/evidence_review_2026-09-10/PLAINTEXT_SOURCEBOOK.md)
 - [September 12 completed workstreams](E:/rabbitv4/rabbit/analysis/leads_2026_09_12/RESULTS.md)
-- [Archive and recovered audio report](C:/Users/lucas/Desktop/gsmo-links/deep-research-2026-09-12/REPORT.md)
-- [This pass's executable audit](C:/Users/lucas/Desktop/read/PUZZLE-REVIEW/audit-puzzle.cjs) and [results with original message contexts](C:/Users/lucas/Desktop/read/PUZZLE-REVIEW/audit-results.json)
+- [Archive and recovered audio report](C:/Users/user/Desktop/gsmo-links/deep-research-2026-09-12/REPORT.md)
+- [This pass's executable audit](C:/Users/user/Desktop/read/PUZZLE-REVIEW/audit-puzzle.cjs) and [results with original message contexts](C:/Users/user/Desktop/read/PUZZLE-REVIEW/audit-results.json)
 
 ## 1. A real blind spot in the latest decryption reports
 
@@ -43,13 +43,13 @@ Consequences are limited but important:
 
 ## 2. The local Phase 3 plaintext is not the verified plaintext
 
-`C:/Users/lucas/Desktop/read/phase3_plaintext.txt` contains 4,095 bytes and begins with non-text bytes. It is not the actual 4,090-byte Phase 3 plaintext. I did not infer how this file was produced.
+`C:/Users/user/Desktop/read/phase3_plaintext.txt` contains 4,095 bytes and begins with non-text bytes. It is not the actual 4,090-byte Phase 3 plaintext. I did not infer how this file was produced.
 
 The reproduced plaintext begins “What if the merovingian is wrong.” Its SHA-256 is:
 
 `c4ad94559a44a927c1032cc0e024515f9510a0806a2d14458dbf4a360af9865f`
 
-An exact verified copy is saved as [phase3-verified.txt](C:/Users/lucas/Desktop/read/PUZZLE-REVIEW/phase3-verified.txt). The existing file was retained as evidence. This matters for any future hash, character-position, or source-text analysis; the filename alone was misleading.
+An exact verified copy is saved as [phase3-verified.txt](C:/Users/user/Desktop/read/PUZZLE-REVIEW/phase3-verified.txt). The existing file was retained as evidence. This matters for any future hash, character-position, or source-text analysis; the filename alone was misleading.
 
 ## 3. DBBI–VIC remains a concrete structural lead
 

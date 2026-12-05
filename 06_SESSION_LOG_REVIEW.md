@@ -1,6 +1,6 @@
 # 06 — Session-log and workspace review (2026-09-13)
 
-This file records what came out of reviewing the AI session logs in `C:\Users\lucas\.codex` (including the archived rollouts in `D:\C-drive-relief\2026-08-22\CodexSessionsArchive`), `C:\Users\lucas\.claude` and `C:\Users\lucas\.cursor`, and the workspaces those logs pointed to. Most of those workspaces were outside `E:\rabbit-combined`, so the first clean-up never saw them.
+This file records what came out of reviewing the AI session logs in `C:\Users\user\.codex` (including the archived rollouts in `D:\C-drive-relief\2026-08-22\CodexSessionsArchive`), `C:\Users\user\.claude` and `C:\Users\user\.cursor`, and the workspaces those logs pointed to. Most of those workspaces were outside `E:\rabbit-combined`, so the first clean-up never saw them.
 
 **Method**
 - 17 reviewer passes read the logs against 01–05.
@@ -191,12 +191,12 @@ These are outside `E:\rabbit-combined` and were never in the earlier distillatio
 | `D:\astra\gsmg-io-5btc-puzzle\` (`tools\` 57 scripts, `oracle\chain_keys.json`, `analysis\`) and `D:\astra\gsmgio-5btc-puzzle-2\hints\` (34 hint images) | ZERO / seven-key Bifid / April binary chain / DEL scripts; fluke-derived keys (mark FLUKE-DERIVED); `The DEL Binding.pdf`, `GSMG Marker Stream Audit.pdf`; `ChatExport_2026-09-04\photos\photo_282@04-08-2023_17-52-15.jpg` (#8972) |
 | `D:\puzle\` and `D:\downloads-8.8\puzle-main\` | `docs\ATTEMPT_LOG.md`, `REFOCUS_2026_08_06`, `SOLVED_STAGE_REAUDIT`, `TELEGRAM_2026_REVIEW`, `HALF_AND_BETTER_HALF`, `gsmgio-5btc-puzzle-master\SALPHASEION_PREREGISTRATION.md`, `VERIFICATION_REPORT.md`, `RESEARCH_LEDGER.md`, `ARCHITECT_479_CONTINUATION.md`, door-probe classification. `D:\downloads-8.8\puzle-main\SOLUTION.md` (50.6 KB) was **not read** — see 14 §M9: it and the neighbouring `gsmgio-5btc-puzzle-master\` (≈100 preregistered `solver\*` scripts including the `yinyang_*` series, `youwon_index21_audit.py`, `WITTEVEEN_IDENTITY_AUDIT.md`) still exist and carry material this folder lacks, e.g. the "479 balance" zeroing reading (14 §M4). They also carry retracted chains presented as verified, so read them with 05 in hand. |
 | `E:\testing-btc-p\fresh-start\` | `EVIDENCE_FIRST_REPORT.md`, `AUTHENTICATED_STAGES`, `derived\canonical_chain.json` (status `REPRODUCIBLE_UNAUTHENTICATED_PADDING_CHAIN`), `derived\chain4.bin`, experiment reports. **Terminal loader bug** (§1). |
-| `C:\Users\lucas\Desktop\idk-btc\` | `adversarial-review\`, `verify-work\`, `known-real\VERIFICATION.md`, `telegram-export-9.8.26\txt\`. **Wrong Better Half target** (§1). |
-| `C:\Users\lucas\Desktop\8.7-fresh-start\` | clean-room digests, `artifacts\pipeline_enum_hits.json` |
-| `C:\Users\lucas\Desktop\5g\` | `analysis\tried_log_v2.txt`, `tried_log_v3.txt`; Reddit captures `reddit1.txt`, `reddit2.txt` (source for the hint-edit diff, 03 §13) |
-| `C:\Users\lucas\Desktop\read\` | `PUZZLE-REVIEW\` newer reports, `dbbi_state.txt` (newer than the copy in rabbit-combined) |
-| `C:\Users\lucas\Desktop\gsmo-links\deep-research-2026-09-12\` | 855-file deep research bundle (`REPORT.md`); Decentraland L−R detail PNG |
-| `C:\Users\lucas\Desktop\test\audit` | audit workspace (hint-audit, exact_binary_recipe, film/architect-diff, adversarial review) |
+| `C:\Users\user\Desktop\idk-btc\` | `adversarial-review\`, `verify-work\`, `known-real\VERIFICATION.md`, `telegram-export-9.8.26\txt\`. **Wrong Better Half target** (§1). |
+| `C:\Users\user\Desktop\8.7-fresh-start\` | clean-room digests, `artifacts\pipeline_enum_hits.json` |
+| `C:\Users\user\Desktop\5g\` | `analysis\tried_log_v2.txt`, `tried_log_v3.txt`; Reddit captures `reddit1.txt`, `reddit2.txt` (source for the hint-edit diff, 03 §13) |
+| `C:\Users\user\Desktop\read\` | `PUZZLE-REVIEW\` newer reports, `dbbi_state.txt` (newer than the copy in rabbit-combined) |
+| `C:\Users\user\Desktop\gsmo-links\deep-research-2026-09-12\` | 855-file deep research bundle (`REPORT.md`); Decentraland L−R detail PNG |
+| `C:\Users\user\Desktop\test\audit` | audit workspace (hint-audit, exact_binary_recipe, film/architect-diff, adversarial review) |
 | `D:\rabbitv2\rabbit\` | `mod.npy` (13×14 int array, origin unknown), `analysis\out\nest_module_door1.txt` |
 | `D:\5btc\` | `independent-analyst-report-2026-09-08.md`, `hint-photos\` (108 files); one wrong salt (§6) |
 | `E:\rabbit-combined\rabbitv3\rabbit\analysis\out\` | row selector, gate audit, `bit167_constraints_2026_09_11`, `finite_crossproduct_2026_09_11`, `specified_constructions_2026_09_11\decisions.json`, `rabbit_tabs_2026_09_10`, `rebus_visual_audit_2026_09_10`, live CDX status csv; `rabbitv3\.firecrawl\live-root.html` |

@@ -168,7 +168,7 @@ Earlier rounds contain claims that were later shown wrong. The raw ledgers in `p
 
 ## 10. Stale paths in old ledgers
 
-- `E:/rabbitv3`, `E:\rabbitv4`, and `C:\Users\lucas\Desktop\…` refer to earlier locations. The material now lives under `E:\rabbit-combined\` and, for what was kept, in this folder.
+- `E:/rabbitv3`, `E:\rabbitv4`, and `C:\Users\user\Desktop\…` refer to earlier locations. The material now lives under `E:\rabbit-combined\` and, for what was kept, in this folder.
 
 ## 11. Line map for `reference_texts/GSMG_COMPLETE_PUZZLE_REFERENCE_2026-09-10.txt`
 
